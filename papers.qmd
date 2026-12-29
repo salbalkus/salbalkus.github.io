@@ -7,6 +7,10 @@ description: |
 
 ## Preprints
 
+[**Quickly approximating a learning algorithm while preserving its statistical rate**](https://arxiv.org/abs/2612.37967)  
+arXiv:2612.37967  
+**Balkus SV**, Hejazi NS. 
+
 [**A Riesz representer perspective on targeted learning**](https://arxiv.org/abs/2604.21721)  
 arXiv:2604.21721  
 **Balkus SV**, Testa C, Hejazi NS.
